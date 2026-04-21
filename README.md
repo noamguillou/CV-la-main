@@ -1,1 +1,2 @@
-# CV-la-main
+# CV-la-main #
+ CV codé entièrement à la main, un autre CV plus sérieux et joli est sur mon github. N'hésitez pas à promenez votre souris et cliquez un peu partout sur l'écran pour un tas de suprises !! ;)
