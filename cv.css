@@ -1,0 +1,237 @@
+/*Classe et id pour le bandeau fixe en haut de la page*/
+.menu{position: sticky;
+    top: 0;
+    text-align:center;
+    font-size: 20px;
+    padding: 2px 5px;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid black;}
+
+.container {display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "photo1 main photo2";
+    align-items: center;
+    gap: 2px;}
+
+@media (max-width: 600px) {
+    .container {grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "photo1"
+            "main"
+            "photo2";
+        text-align: center;}
+        h1 { font-size: 1.2rem; }
+        h2 { font-size: 1rem; }}
+
+#item-a {grid-area: photo1;}
+#item-b {grid-area: main;}
+#item-c {grid-area: photo2;}
+
+#item-a img, #item-c img {
+    height: 100px;       
+    width: auto;        
+    object-fit: contain; 
+    padding: 5px;      
+}
+#titre1{margin: 4px 2px;
+    font-size:1.6em;}
+#soustitre1{margin: 4px 2px;
+    font-size:1.2em;}
+
+/* Style pour la photo et les coordonnées */
+.introduction {display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-areas: "photo main";
+    align-items: flex-start;
+    gap: 20px;}
+@media (max-width: 800px) {
+    .introduction {grid-template-columns: 1fr;
+        grid-template-areas: 
+        "photo"
+        "main";
+        text-align: start;
+        gap:20px}
+    #main {align-items: start;
+        justify-content: start;}
+    #photo {margin-top: auto;
+        margin-bottom: auto;
+        margin-left: auto; 
+        margin-right: auto;}}
+#photo {grid-area: photo;}
+#photo img { margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    height: auto;       
+    width: 100%;
+    max-width: 400px;      
+    object-fit: contain; 
+    padding: 5px;}
+#main {grid-area: main;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    gap: 15px;}
+    
+.texte{display: flex ;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    gap: 10px;}
+.pourlefun{transition: all 0.4s ease-in-out;}
+.pourlefun:hover{transform: scale(1.1); 
+    color: blue;
+    font-weight: bold;}
+
+/* Style pour le LinkedIN */
+.espacement{margin: 20px 10px}
+a {transition: all 0.6s ease-in 0.15s;}
+a:hover{letter-spacing: 10px;
+    background-color: #f91404;
+    padding-left: 10px;
+    font-weight: 900;
+    color: rgb(88, 218, 238);
+    border : 3px black solid;
+    border-radius: 10px;
+    text-decoration: none;}
+
+/* Style pour l'éducation */
+.education {display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-areas: "main photo";
+    align-items: flex-start;
+    gap: 20px;}
+@media (max-width: 1000px) {
+    .education {grid-template-columns: 1fr;
+        grid-template-areas: 
+        "photo"
+        "main";
+        text-align: start;
+        gap:20px}
+    #main {align-items: start;
+        justify-content: start;}
+    #photo2 {margin-top: auto;
+        margin-bottom: auto;
+        margin-left: auto; 
+        margin-right: auto;}}
+    #photo2 {grid-area: photo;}
+#photo2 img {height: auto;       
+    width: 100%;
+    max-width: 300px;      
+    object-fit: contain;
+    padding: 50px;}
+#main2 {grid-area: main;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    gap: 15px;}
+.texte{display: flex ;
+    justify-content: flex-start;
+    flex-flow: row wrap;
+    gap: 10px;}
+
+/* Style pour l'expérience professionnelle */
+.suite{display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-areas: "photo main";
+    align-items: flex-start;
+    gap: 20px;}
+@media (max-width: 1200px) {
+    .suite {grid-template-columns: 1fr;
+        grid-template-areas: 
+        "photo"
+        "main";
+        text-align: start;
+        gap:20px}
+    #main3 {align-items: start;
+        justify-content: start;}
+    #photo3 {margin-top: auto;
+        margin-bottom: auto;
+        margin-left: auto; 
+        margin-right: auto;}}
+
+#photo3 {grid-area: photo;}
+#photo3 img {height: 400px;       
+    width: auto;
+    max-width: 400px;      
+    object-fit: contain; 
+    padding: 5px;}
+#main3 {grid-area: main;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    gap: 15px;}
+
+/* Style pour les compétences et les langues */
+.jaiplusdidees{display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-areas: "skills languages";
+    align-items: flex-start;
+    gap: 20px;}
+    @media (max-width: 800px) {
+    .jaiplusdidees {grid-template-columns: 1fr;
+        grid-template-areas: 
+        "skills"
+        "languages";
+        text-align: start;
+        gap:20px}
+    #skills {align-items: start;
+        justify-content: start;}
+    #languages {align-items: start;
+        justify-content: start;}
+    }
+#skills {grid-area: skills;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    gap: 15px;}
+#languages {grid-area: languages;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    gap: 15px;} 
+
+/* Style pour les titres et les sections du CV */
+.grandepartie{font-size: 150%;
+    font-weight: 600 ;}
+
+.section{background-color: lightgoldenrodyellow;
+    margin-top: 10px; 
+    border-radius: 10px; 
+    padding: 10px;}
+
+
+.chapitre{padding: 5px 20px; 
+    b: 10px;} 
+
+.soustitre{font-size: 120%;
+    font-weight: 600 ;}
+
+.ecole{font-size: small;
+color: grey;}
+
+.date{font-size: smaller;}  
+
+p {margin: 0}
+
+.experience{margin: 10px;}
+
+.coordonees{display: flex;
+    justify-content: end;}
+
+.test{display: flex;
+justify-content: flex-start;}
